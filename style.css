@@ -1,0 +1,78 @@
+:root {
+  --bg:#f6fbf6;
+  --card:#ffffff;
+  --accent:#2D7A3E;
+  --muted:#62736b;
+}
+
+* { box-sizing: border-box; }
+html, body { height:100%; }
+
+body {
+  margin:0;
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(180deg,var(--bg),#eaf6ea);
+  color:#123;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Splash */
+.splash {
+  position:fixed; inset:0;
+  display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(180deg,#fff 0%, #e9f6ea 80%);
+  z-index:40;
+}
+.splash-inner { text-align:center; }
+.logo-circle {
+  width:72px; height:72px; border-radius:18px;
+  background:var(--accent); display:inline-flex;
+  align-items:center; justify-content:center;
+  color:#fff; font-size:36px;
+  box-shadow:0 8px 20px rgba(45,122,62,0.18);
+}
+.splash h1 { margin:.6rem 0 0; font-size:24px; color:var(--accent); }
+.splash p { margin:6px 0 0; color:var(--muted); }
+
+.hidden { display:none; }
+
+/* App */
+.app { width:min(720px,96%); margin:2rem auto; }
+.header {
+  display:flex; justify-content:space-between;
+  align-items:center; margin-bottom:1rem;
+}
+.brand { display:flex; gap:.8rem; align-items:center; }
+.brand h1 { font-size:20px; margin:0; color:var(--accent); }
+.streak { color:var(--muted); }
+
+.tip-card {
+  background:var(--card);
+  padding:1.3rem;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(16,40,12,0.06);
+}
+.tip-card h2 { margin:0 0 .3rem; font-size:18px; }
+.tip-card p { margin:0 0 1rem; line-height:1.5; }
+.meta { color:var(--muted); margin-bottom:1rem; }
+
+.actions { display:flex; gap:.6rem; }
+.btn {
+  background:var(--accent); border:0; color:white;
+  padding:.6rem .9rem; border-radius:10px;
+  font-weight:600; cursor:pointer;
+}
+.btn.outline {
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(45,122,62,0.14);
+}
+
+.footer { text-align:center; margin-top:1rem; color:var(--muted); }
+
+@media (max-width:480px) {
+  .logo-circle { width:56px; height:56px; font-size:28px; }
+  .tip-card { padding:1rem; }
+}

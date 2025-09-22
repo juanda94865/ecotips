@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#2D7A3E" />
+  <title>EcoTips — Consejos ecológicos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Splash screen -->
+  <div id="splash" class="splash">
+    <div class="splash-inner">
+      <div class="logo-circle">🌿</div>
+      <h1>EcoTips</h1>
+      <p>Pequeños gestos, gran impacto</p>
+    </div>
+  </div>
+
+  <!-- App container -->
+  <main id="app" class="app hidden">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-circle">🌿</div>
+        <h1>EcoTips</h1>
+      </div>
+      <div class="streak">Racha: <span id="streak">0</span></div>
+    </header>
+
+    <section class="tip-card" id="tipCard" aria-live="polite">
+      <h2 id="tipTitle">Consejo del día</h2>
+      <p id="tipText">Cargando...</p>
+      <div class="meta">
+        <small id="tipSource"></small>
+      </div>
+      <div class="actions">
+        <button id="doneBtn" class="btn">Lo hice ✅</button>
+        <button id="nextBtn" class="btn outline">Siguiente</button>
+        <button id="shareBtn" class="btn outline">Copiar</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Consejos generados localmente · Sin datos personales</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
