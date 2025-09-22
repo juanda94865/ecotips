@@ -1,4 +1,4 @@
-(() => {
+document.addEventListener("DOMContentLoaded", () => {
   const tips = [
     {text: 'Cierra el grifo mientras te cepillas los dientes: puedes ahorrar hasta 8 litros por minuto.', source: 'Agua'},
     {text: 'Usa bolsas reutilizables para tus compras y evita las bolsas plásticas de un solo uso.', source: 'Plástico'},
@@ -42,7 +42,7 @@
   function renderTip(index){
     const tip = tips[index];
     tipText.textContent = tip.text;
-    tipTitle.textContent = 'Consejo #'+(index+1);
+    tipTitle.textContent = 'Consejo #' + (index+1);
     tipSource.textContent = tip.source ? 'Categoría: '+tip.source : '';
     localStorage.setItem(KEY_LAST_INDEX, index);
   }
@@ -125,4 +125,4 @@
   showSplashThenApp();
   renderTip(pickTipByDay());
   updateStreakDisplay();
-})();
+});
